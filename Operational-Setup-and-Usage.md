@@ -21,7 +21,7 @@ export DNS_NAME="mytestdomain.com"
 wget https://dl.eff.org/certbot-auto
 chmod a+x ./certbot-auto
 ./certbot-auto -q
-./certbot-auto certonly -d $ALT_NAME.praetorian-purple.com --standalone --register-unsafely-without-email -n --agree-tos
+./certbot-auto certonly -d $DNS_NAME --standalone --register-unsafely-without-email -n --agree-tos
 ```
 
 ### Installation
