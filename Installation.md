@@ -1,5 +1,7 @@
 # Debian/Ubuntu
 
+Source: https://github.com/rapid7/metasploit-framework/tree/master/docker
+
 * Install docker
 
 ```
@@ -32,6 +34,12 @@ services:
       - 443:443
       - 80:80
 " > docker-compose.local.override.yml
+```
+
+* Now you need to set the `COMPOSE_FILE` environment variable to load your local override.
+
+```
+echo "COMPOSE_FILE=./docker-compose.yml:./docker-compose.override.yml:./docker-compose.local.override.yml" >> .env
 ```
 
 * Build the container
