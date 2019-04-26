@@ -59,3 +59,5 @@ docker-compose build
 ```
 chmod -R ugo+rw ~/.msf4
 ```
+
+* Run `reload_all` so modules will show up when you search
