@@ -4,6 +4,8 @@ Source: https://github.com/rapid7/metasploit-framework/tree/master/docker
 
 * Install docker
 
+If using Kali, follow the instructions here instead: https://medium.com/@calypso_bronte/installing-docker-in-kali-linux-2018-1-ef3a8ce3648
+
 ```
 curl -fsSL https://download.docker.com/linux/ubuntu/gpg | apt-key add -
 apt-key fingerprint 0EBFCD88
