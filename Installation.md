@@ -13,6 +13,10 @@ apt-get -y update
 apt-get -y install docker-ce
 ```
 
+* Install docker-compose
+
+https://docs.docker.com/compose/install/
+
 * Get the project
 
 ```
@@ -41,6 +45,10 @@ services:
 ```
 echo "COMPOSE_FILE=./docker-compose.yml:./docker-compose.override.yml:./docker-compose.local.override.yml" >> .env
 ```
+
+* Start the docker service
+
+`service docker start`
 
 * Build the container
 
