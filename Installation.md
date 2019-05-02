@@ -16,7 +16,7 @@ apt-get -y install docker-ce
 * Get the project
 
 ```
-git clone git@github.com:praetorian-inc/purple-team-attack-automation.git
+git clone https://github.com/praetorian-code/purple-team-attack-automation.git
 cd purple-team-attack-automation
 ```
 * Modify LHOST and exposed ports
@@ -91,7 +91,7 @@ sudo ln -s /usr/local/bin/docker-compose /usr/bin/docker-compose
 * Get the project
 
 ```
-git clone git@github.com:praetorian-inc/purple-team-attack-automation.git
+git clone https://github.com/praetorian-code/purple-team-attack-automation.git
 cd purple-team-attack-automation
 ```
 * Modify LHOST and exposed ports
